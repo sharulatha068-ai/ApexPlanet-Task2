@@ -1,0 +1,112 @@
+body {
+    background-image: url('background.jpg');
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero section */
+.hero {
+    background-image: url('first page.jpg');
+    height: 650px;
+    display: flex;
+    justify-content: flex-start; /* move left */
+    align-items: center;
+    padding-left: 80px; /* space from left */
+
+}
+
+/* Title + subtitle (BLACK as you asked) */
+.hero-content {
+   
+    text-align: left; /* align text left */
+
+}
+
+.hero-content h1,
+.hero-content h3 {
+    color: black;
+    text-shadow: none;
+}
+
+/* Product layout */
+.one {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Card design */
+.one div {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect */
+.one div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Image styling (slightly curved) */
+.one img {
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    border: 2px solid #555;
+}
+
+/* Text */
+.para1, .para2, .para3 {
+    font-size: 16px;
+    color: #333;
+    width: 200px;
+}
+
+/* Cart */
+.cart {
+    position: fixed;
+    top: 10px;
+    right: 20px;
+    background: black;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Buttons */
+button {
+    padding: 8px 15px;
+    margin-top: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: #4CAF50;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2e7d32;
+}
+
+/* Form styling */
+form {
+    background: rgba(255,255,255,0.95);
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}

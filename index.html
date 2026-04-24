@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech product showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Cart -->
+<div class="cart">
+    Cart: <span id="cartCount">0</span>
+</div>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>Tech product showcase</h1>
+        <h3>Explore the latest gadgets and tech products</h3>
+    </div>
+</div>
+
+<br>
+
+<div class="one">
+
+    <div>
+        <h2>Smartwatch</h2>
+        <img src="smartwatch.avif" width="250px" height="250px">
+        <p class="para1">Smartwatch description</p>
+        <button onclick="buyProduct('Smartwatch')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Wireless earbuds</h2>
+        <img src="earbuds.jpg" width="250px" height="250px">
+        <p class="para2">Earbuds description</p>
+        <button onclick="buyProduct('Earbuds')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Laptop</h2>
+        <img src="laptop.avif" width="250px" height="250px">
+        <p class="para3">Laptop description</p>
+        <button onclick="buyProduct('Laptop')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Mouse</h2>
+        <img src="mouse.jpg" width="250px" height="250px">
+        <p class="para3">Mouse description</p>
+        <button onclick="buyProduct('Mouse')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Printer</h2>
+        <img src="printer.jpg" width="250px" height="250px">
+        <p class="para3">Printer description</p>
+        <button onclick="buyProduct('Printer')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Keyboard</h2>
+        <img src="Keyboard1.jpg" width="250px" height="250px">
+        <p class="para3">Keyboard description</p>
+        <button onclick="buyProduct('Keyboard')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Microphone</h2>
+        <img src="microphone.avif" width="250px" height="250px">
+        <p class="para3">Microphone description</p>
+        <button onclick="buyProduct('Microphone')">Buy Now</button>
+    </div>
+
+    <div>
+        <h2>Router</h2>
+        <img src="router1.jpg" width="250px" height="250px">
+        <p class="para3">Router description</p>
+        <button onclick="buyProduct('Router')">Buy Now</button>
+    </div>
+
+</div>
+
+<br><br>
+
+<center>
+<h2>Product Inquiry</h2>
+
+<form name="myForm" onsubmit="return validateForm()">
+    <label>Name:</label>
+    <input type="text" name="name">
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email">
+    <br><br>
+
+    <label>Message:</label>
+    <textarea name="message"></textarea>
+    <br><br>
+
+    <button type="submit">Submit</button>
+</form>
+</center>
+
+<script src="script.js"></script>
+
+</body>
+</html>
